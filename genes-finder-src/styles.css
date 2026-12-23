@@ -1,0 +1,103 @@
+/* Tailwind layers, generated at build time from the classes used in app.jsx and data.js */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Bedside UI Base Styles --- */
+html, body { margin: 0; background: #f1f5f9; }
+html.dark, html.dark body { background: #0b1220; color-scheme: dark; }
+
+/* Full-screen modals: fill 100% of the visible viewport with an independent scrollable body */
+#main-app-container { padding-bottom: 6rem; }
+.gf-modal-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+.gf-modal-sheet {
+  flex: 1 1 0%;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 0;
+}
+.gf-modal-body {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+/* Horizontal filter rails scroll without a visible scrollbar */
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+
+/* --- tailwindcss-animate equivalents --- */
+@keyframes tw-enter {
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0)
+               scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), 1);
+  }
+}
+.animate-in {
+  animation-name: tw-enter;
+  animation-duration: 150ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+.animate-in.duration-200 { animation-duration: 200ms; }
+.animate-in.duration-300 { animation-duration: 300ms; }
+
+.fade-in { --tw-enter-opacity: 0; }
+.zoom-in-95 { --tw-enter-scale: 0.95; }
+.slide-in-from-top-2 { --tw-enter-translate-y: -0.5rem; }
+.slide-in-from-bottom-2 { --tw-enter-translate-y: 0.5rem; }
+.slide-in-from-bottom-4 { --tw-enter-translate-y: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-in { animation: none; }
+}
+
+/* Visible keyboard focus on every control */
+:focus-visible { outline: 2px solid #6366f1; outline-offset: 2px; }
+html.dark :focus-visible { outline-color: #a5b4fc; }
+
+/* Fluent touches: two-layer elevation, quick press feedback */
+.shadow-sm { box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); }
+button { transition-duration: .1s; }
+button:active:not(:disabled) { filter: brightness(.93); }
+
+/* Smooth motion */
+button, a, summary, input, select, textarea {
+  transition-property: color, background-color, border-color, box-shadow, filter, opacity;
+  transition-duration: .15s;
+  transition-timing-function: ease;
+}
+@media (hover: hover) {
+  .shadow-sm { transition: box-shadow .2s ease, border-color .2s ease, background-color .2s ease, color .15s ease, transform .2s ease, opacity .2s ease; }
+  .shadow-sm:hover { box-shadow: 0 2px 6px rgba(0,0,0,.10), 0 1px 2px rgba(0,0,0,.14); }
+}
+@keyframes dlg-fade { from { opacity: 0; } }
+[role="dialog"] { animation: dlg-fade .18s ease both; }
+@keyframes det-fade { from { opacity: 0; } }
+details[open] > :not(summary) { animation: det-fade .2s ease both; }
+html.theme-fade, html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
+  transition: background-color .3s ease, color .3s ease, border-color .3s ease, fill .3s ease, stroke .3s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  [role="dialog"], details[open] > :not(summary) { animation: none; }
+  html.theme-fade, html.theme-fade * { transition: none !important; }
+  button, a, summary, input, select, textarea, .shadow-sm { transition: none; }
+}
