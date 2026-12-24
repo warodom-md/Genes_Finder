@@ -1511,7 +1511,7 @@ const LiveGenomeLookup = ({ query, t }) => {
           <p className="text-[11px] md:text-xs text-slate-500 mt-0.5">{t.liveSub}</p>
         </div>
         <button onClick={runLiveSearch} disabled={status === 'loading'}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 text-white text-xs font-bold shadow-sm transition-colors">
+          className="max-w-full sm:shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 text-white text-xs font-bold shadow-sm transition-colors">
           <Search className="w-3.5 h-3.5" /> {status === 'loading' ? t.liveSearching : `${t.liveBtn}: “${trimmed}”`}
         </button>
       </div>
