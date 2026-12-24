@@ -1658,7 +1658,7 @@ function App() {
 
   const t = COPY[lang];
 
-  useEffect(() => { try { localStorage.setItem('gf-lang', lang); } catch (e) {} }, [lang]);
+  useEffect(() => { document.documentElement.lang = lang; try { localStorage.setItem('gf-lang', lang); } catch (e) {} }, [lang]);
 
   useEffect(() => {
     const onResize = () => {
@@ -1896,7 +1896,8 @@ function App() {
             </h1>
             <p className="hidden sm:block text-xs md:text-sm text-slate-600">{t.subtitle}</p>
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 sm:block">
-              <p className="text-[10px] md:text-xs font-semibold text-indigo-600 sm:mt-1">{t.creditLine}</p>
+              <p className="text-[10px] md:text-xs font-semibold text-indigo-600 sm:mt-1">Made by Warodom Phaenthong, M.D.</p>
+              <p className="text-[10px] md:text-xs font-semibold text-slate-500">{t.creditLine}</p>
               <a href="#disclaimer-heading" onClick={(e) => { e.preventDefault(); document.getElementById('disclaimer-heading')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}
                 className="block sm:mt-0.5 text-[11px] md:text-xs font-semibold text-amber-700 hover:underline print:hidden">{t.discLink}</a>
             </div>
