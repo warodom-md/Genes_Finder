@@ -5389,7 +5389,7 @@ const CHANGELOG = [
       'Genes with treatment advice checked against labels and guidelines. Venetoclax: off-label in myeloma, with a US label warning of more deaths. IL-23 inhibitors do not work in ankylosing spondylitis. ADA2 deficiency: avoid aspirin and anticoagulants. Mitapivat added for thalassemia (US label). Label limits added for newer drugs.',
       'Last group of diseases checked where a source could be opened. Glanzmann: platelets before rFVIIa. Type 3 von Willebrand: no desmopressin. Myotonic dystrophy: no mexiletine with heart involvement. Williams: avoid vitamin D supplements. RA: JAK inhibitor boxed warning. PTEN and BAP1 screening ages and Thai prevalence of RA and systemic sclerosis updated.',
       'Safety: voxelotor, tazemetostat and valoctocogene marked as withdrawn; US limits and boxed warning added for Elevidys gene therapy; pyridostigmine warning extended to DOK7 and COLQ myasthenia.',
-      'A first group of other diseases checked against GeneReviews, guidelines and US labels: surveillance ages, surgery thresholds, doses and prevalence corrected. Entries with no source list have not been checked yet.',
+      'A first group of other diseases checked against GeneReviews, guidelines and US labels: surveillance ages, surgery thresholds, doses and prevalence corrected.',
       'HLA-B*15:02 and HLA-B*58:01 tests: Universal Coverage Scheme payment listing added.',
     ],
     th: [
@@ -5403,7 +5403,7 @@ const CHANGELOG = [
       'ตรวจสอบยีนที่มีคำแนะนำการรักษากับฉลากยาและแนวทางเวชปฏิบัติ Venetoclax: ใช้นอกข้อบ่งชี้ใน myeloma และฉลากยาสหรัฐฯ เตือนว่ามีผู้เสียชีวิตเพิ่มขึ้น ยากลุ่ม IL-23 inhibitor ไม่ได้ผลใน ankylosing spondylitis ภาวะพร่อง ADA2: เลี่ยง aspirin และยาต้านการแข็งตัวของเลือด เพิ่ม mitapivat สำหรับธาลัสซีเมีย (ฉลากยาสหรัฐฯ) และเพิ่มข้อจำกัดตามฉลากของยาใหม่',
       'ตรวจสอบโรคกลุ่มสุดท้ายเท่าที่เปิดแหล่งอ้างอิงได้ Glanzmann: ให้เกล็ดเลือดก่อน rFVIIa โรค von Willebrand ชนิดที่ 3: ห้ามใช้ desmopressin โรค myotonic dystrophy: ห้ามใช้ mexiletine หากมีความผิดปกติของหัวใจ Williams: เลี่ยงวิตามินดีเสริม RA: เพิ่มคำเตือนของ JAK inhibitor และปรับอายุที่เริ่มคัดกรองของ PTEN และ BAP1 รวมถึงความชุกในคนไทยของ RA และ systemic sclerosis',
       'ความปลอดภัย: ระบุว่า voxelotor, tazemetostat และ valoctocogene ถูกถอนออกจากตลาดแล้ว เพิ่มข้อจำกัดและคำเตือนของสหรัฐฯ สำหรับยีนบำบัด Elevidys และเพิ่มคำเตือนการใช้ pyridostigmine ในกลุ่ม DOK7 และ COLQ',
-      'ตรวจสอบโรคอื่นกลุ่มแรกกับ GeneReviews แนวทางเวชปฏิบัติ และฉลากยาสหรัฐฯ: แก้ไขอายุที่เริ่มเฝ้าระวัง เกณฑ์การผ่าตัด ขนาดยา และความชุก รายการที่ไม่มีแหล่งอ้างอิงแสดงว่ายังไม่ได้ตรวจสอบ',
+      'ตรวจสอบโรคอื่นกลุ่มแรกกับ GeneReviews แนวทางเวชปฏิบัติ และฉลากยาสหรัฐฯ: แก้ไขอายุที่เริ่มเฝ้าระวัง เกณฑ์การผ่าตัด ขนาดยา และความชุก',
       'การตรวจ HLA-B*15:02 และ HLA-B*58:01: เพิ่มข้อมูลรายการจ่ายของสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง)',
     ],
   },
