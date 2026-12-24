@@ -150,14 +150,14 @@ const COPY = {
     isTh: false,
     title: 'Genes Finder',
     subtitle: 'Bidirectional database of human genes, chromosomal loci, inheritance patterns, and genetic diseases',
-    creditLine: `${STATS.genes} Curated Genes · ${STATS.diseases} Genetic Diseases · ${STATS.links} Verified Links`,
+    creditLine: `${STATS.genes} Curated Genes · ${STATS.diseases} Genetic Diseases · ${STATS.links} Links`,
     discLink: 'Clinical reference only — read disclaimer',
     themeToDark: 'Switch to dark mode',
     themeToLight: 'Switch to light mode',
     guides: {
       inherit: 'Inheritance Guide',
       map: 'Relation Map',
-      acmg: 'ACMG SF v3.2',
+      acmg: 'ACMG SF v3.3',
       panels: 'Disease Groups',
       chr: 'Chromosomes',
       testing: 'Testing Guide',
@@ -190,7 +190,7 @@ const COPY = {
     scopeDiseases: 'Diseases',
     inheritLabel: 'Inheritance',
     flagsLabel: 'Highlights',
-    flagAcmg: 'ACMG SF v3.2',
+    flagAcmg: 'ACMG SF v3.3',
     flagThai: 'Thailand / SEA',
     flagTx: 'Targeted / Gene Tx',
     flagRepeat: 'Repeat Expansion',
@@ -246,6 +246,7 @@ const COPY = {
     srcShow: 'Show external sources',
     srcHide: 'Hide external sources',
     srcLabel: 'External Databases',
+    refsLabel: 'Sources Checked',
     compareTitle: 'Side-by-Side Comparison',
     compareBtn: 'Compare (2)',
     compareNeedTwo: 'Select 1 more gene or disease to compare',
@@ -270,7 +271,7 @@ const COPY = {
     discPoints: [
       'Genes Finder is an educational and bedside clinical reference tool for healthcare professionals and students. It does not replace formal medical genetics consultation, laboratory variant classification (ACMG/AMP guidelines), or clinical judgement.',
       'The built-in offline dataset contains high-yield curated genes and genetic disorders; absence of a gene or variant from this reference does not exclude a genetic etiology. Confirm specific variant pathogenicity using ClinVar, OMIM, GeneReviews, and accredited clinical laboratories.',
-      'Pharmacogenomic and surveillance recommendations (e.g., ACMG SF v3.2, NCCN, CPIC, Thailand MOPH) evolve over time — verify current guidelines before initiating surgical prophylaxis, chemotherapy adjustments, or targeted therapies.',
+      'Pharmacogenomic and surveillance recommendations (e.g., ACMG SF v3.3, NCCN, CPIC, Thailand MOPH) evolve over time — verify current guidelines before initiating surgical prophylaxis, chemotherapy adjustments, or targeted therapies.',
     ],
     discReviewed: `Curated dataset: ${STATS.genes} genes · ${STATS.diseases} genetic diseases · ${STATS.links} bidirectional links · Updated Dec 2026`,
     refTitle: 'References & Authoritative Databases',
@@ -287,7 +288,7 @@ const COPY = {
     guides: {
       inherit: 'การถ่ายทอด',
       map: 'แผนผังเชื่อมโยง',
-      acmg: 'ACMG SF v3.2',
+      acmg: 'ACMG SF v3.3',
       panels: 'กลุ่มโรค',
       chr: 'โครโมโซม',
       testing: 'การเลือกการตรวจ',
@@ -320,7 +321,7 @@ const COPY = {
     scopeDiseases: 'โรค',
     inheritLabel: 'การถ่ายทอด',
     flagsLabel: 'จุดเด่น',
-    flagAcmg: 'ACMG SF v3.2',
+    flagAcmg: 'ACMG SF v3.3',
     flagThai: 'พบบ่อยในไทย/เอเชีย',
     flagTx: 'มียามุ่งเป้า/ยีนบำบัด',
     flagRepeat: 'ชุดเบสซ้ำ (Repeat)',
@@ -376,6 +377,7 @@ const COPY = {
     srcShow: 'แสดงแหล่งข้อมูลภายนอก',
     srcHide: 'ซ่อนแหล่งข้อมูลภายนอก',
     srcLabel: 'ฐานข้อมูลอ้างอิง',
+    refsLabel: 'แหล่งอ้างอิงที่ตรวจสอบแล้ว',
     compareTitle: 'เปรียบเทียบเคียงข้าง',
     compareBtn: 'เปรียบเทียบ (2)',
     compareNeedTwo: 'เลือกเพิ่มอีก 1 ยีนหรือโรคเพื่อเปรียบเทียบ',
@@ -400,7 +402,7 @@ const COPY = {
     discPoints: [
       'Genes Finder เป็นเครื่องมืออ้างอิงเพื่อการศึกษาและการดูแลผู้ป่วยเบื้องต้นสำหรับบุคลากรทางการแพทย์และนักศึกษา ไม่สามารถใช้แทนการปรึกษาแพทย์เวชพันธุศาสตร์ การแปลผลการกลายพันธุ์ตามเกณฑ์ ACMG/AMP หรือดุลยพินิจทางคลินิกได้',
       'ฐานข้อมูลออฟไลน์รวบรวมยีนและโรคทางพันธุกรรมที่สำคัญทางคลินิก การไม่พบยีนในฐานข้อมูลไม่ได้ตัดโอกาสการเกิดโรคทางพันธุกรรม ควรตรวจสอบเพิ่มเติมจาก ClinVar, OMIM, GeneReviews และห้องปฏิบัติการที่ได้มาตรฐาน',
-      'แนวทางการตรวจคัดกรอง เภสัชพันธุศาสตร์ และการรักษามุ่งเป้า (ACMG SF v3.2, CPIC, กรมวิทยาศาสตร์การแพทย์) มีการปรับปรุงอย่างต่อเนื่อง โปรดตรวจสอบแนวทางล่าสุดก่อนตัดสินใจรักษา',
+      'แนวทางการตรวจคัดกรอง เภสัชพันธุศาสตร์ และการรักษามุ่งเป้า (ACMG SF v3.3, CPIC, กรมวิทยาศาสตร์การแพทย์) มีการปรับปรุงอย่างต่อเนื่อง โปรดตรวจสอบแนวทางล่าสุดก่อนตัดสินใจรักษา',
     ],
     discReviewed: `ฐานข้อมูลคัดสรร: ${STATS.genes} ยีน · ${STATS.diseases} โรค · ${STATS.links} ความเชื่อมโยง · อัปเดต ธ.ค. 2026`,
     refTitle: 'เอกสารอ้างอิงและฐานข้อมูลหลัก',
@@ -787,6 +789,17 @@ const DetailModal = ({ item, history, onBack, onJump, onClose, isSelected, onTog
             </>
           )}
 
+          {/* Sources this entry was checked against */}
+          {item.refs && section(t.refsLabel, (
+            <ul className="flex flex-col text-xs text-slate-600 leading-relaxed">
+              {item.refs.map(k => SOURCES[k]).map(r => (
+                <li key={r.url}>
+                  <a href={r.url} target="_blank" rel="noopener noreferrer" className="block py-1.5 text-indigo-600 hover:underline break-words">{r.cite} <ExternalLink className="w-3 h-3 inline" /></a>
+                </li>
+              ))}
+            </ul>
+          ))}
+
           {/* External Sources (folded behind Show sources toggle, Bedside UI pattern) */}
           {showSrc && (
             <section className="bg-slate-50 rounded-xl border border-slate-200 p-3">
@@ -995,10 +1008,10 @@ const RelationshipMapModal = ({ initialItem, t, onClose, onOpenDetail }) => {
   );
 };
 
-// --- Guide Modal 3: ACMG SF v3.2 Actionable Genes ---
+// --- Guide Modal 3: ACMG SF v3.3 Actionable Genes ---
 const ACMG_CANCER = new Set(['APC','BMPR1A','BRCA1','BRCA2','MAX','MEN1','MLH1','MSH2','MSH6','MUTYH','NF2','PALB2','PMS2','PTEN','RB1','RET','SDHAF2','SDHB','SDHC','SDHD','SMAD4','STK11','TMEM127','TP53','TSC1','TSC2','VHL','WT1']);
-const ACMG_CARDIO = new Set(['ACTA2','ACTC1','APOB','BAG3','CALM1','CALM2','CALM3','CASQ2','COL3A1','DES','DSC2','DSG2','DSP','FBN1','FLNC','KCNH2','KCNQ1','LDLR','LMNA','MYBPC3','MYH11','MYH7','MYL2','MYL3','PCSK9','PKP2','PRKAG2','RBM20','RYR2','SCN5A','SMAD3','TGFBR1','TGFBR2','TMEM43','TNNC1','TNNI3','TNNT2','TPM1','TRDN','TTN']);
-const ACMG_METAB  = new Set(['BTD','GAA','GLA','OTC']);
+const ACMG_CARDIO = new Set(['ACTA2','ACTC1','APOB','BAG3','CALM1','CALM2','CALM3','CASQ2','COL3A1','DES','DSC2','DSG2','DSP','FBN1','FLNC','KCNH2','KCNQ1','LDLR','LMNA','MYBPC3','MYH11','MYH7','MYL2','MYL3','PCSK9','PKP2','PLN','PRKAG2','RBM20','RYR2','SCN5A','SMAD3','TGFBR1','TGFBR2','TMEM43','TNNC1','TNNI3','TNNT2','TPM1','TRDN','TTN']);
+const ACMG_METAB  = new Set(['ABCD1','BTD','CYP27A1','GAA','GLA','OTC']);
 
 const AcmgModal = ({ t, onClose, onOpenDetail, onFilterAcmg }) => {
   const acmgGenes = useMemo(() => GENES.filter(g => g.acmg), []);
@@ -1014,8 +1027,8 @@ const AcmgModal = ({ t, onClose, onOpenDetail, onFilterAcmg }) => {
         <div className="border-b border-slate-200 bg-slate-50 shrink-0 px-4 py-3.5 sm:px-6 sm:py-4">
           <div className="max-w-4xl mx-auto w-full flex items-start justify-between gap-3">
           <div>
-            <h2 className="text-lg font-extrabold text-slate-800">ACMG SF v3.2 — {t.isTh ? 'ยีนที่มีแนวทางป้องกันและรักษาชัดเจน' : 'Clinically Actionable Secondary Findings'}</h2>
-            <p className="text-xs text-slate-500 mt-0.5">{t.isTh ? `ครบทั้ง ${acmgGenes.length} ยีนตามเกณฑ์ ACMG SF v3.2 อย่างเป็นทางการที่แนะนำให้รายงานผลเมื่อตรวจ WES/WGS` : `Complete official ${acmgGenes.length}-gene ACMG SF v3.2 list recommended for reporting on clinical exome/genome sequencing`}</p>
+            <h2 className="text-lg font-extrabold text-slate-800">ACMG SF v3.3 — {t.isTh ? 'ยีนที่มีแนวทางป้องกันและรักษาชัดเจน' : 'Clinically Actionable Secondary Findings'}</h2>
+            <p className="text-xs text-slate-500 mt-0.5">{t.isTh ? `ครบทั้ง ${acmgGenes.length} ยีนตามเกณฑ์ ACMG SF v3.3 อย่างเป็นทางการที่แนะนำให้รายงานผลเมื่อตรวจ WES/WGS` : `Complete official ${acmgGenes.length}-gene ACMG SF v3.3 list recommended for reporting on clinical exome/genome sequencing`}</p>
           </div>
           <button onClick={onClose} className="p-2 -m-1 text-slate-500 hover:text-slate-700 hover:bg-white rounded-full shrink-0" aria-label={t.detailClose}><X className="w-5 h-5" /></button>
           </div>
@@ -1041,7 +1054,7 @@ const AcmgModal = ({ t, onClose, onOpenDetail, onFilterAcmg }) => {
         <div className="border-t border-slate-200 bg-slate-50 shrink-0 px-4 py-3 sm:px-6">
           <div className="max-w-4xl mx-auto w-full flex justify-between items-center gap-2">
           <button onClick={() => { onFilterAcmg(); onClose(); }} className="px-3.5 py-2 rounded-lg text-xs font-bold bg-rose-600 text-white hover:bg-rose-500">
-            {t.isTh ? 'กรองแสดงเฉพาะ ACMG ในหน้าหลัก' : 'Filter Main List to ACMG SF v3.2'}
+            {t.isTh ? 'กรองแสดงเฉพาะ ACMG ในหน้าหลัก' : 'Filter Main List to ACMG SF v3.3'}
           </button>
           <button onClick={onClose} className="px-4 py-2 rounded-lg text-xs font-bold bg-slate-800 text-white hover:bg-slate-700">{t.detailClose}</button>
           </div>
@@ -1317,7 +1330,7 @@ const LegendModal = ({ t, onClose, onSelectSystem }) => {
           </section>
           {section(t.inheritLabel, Object.values(INHERITANCE_META).map(m => row(<InheritanceChip code={m.code} isTh={t.isTh} />, t.isTh ? `${m.th} — ${m.riskTh}` : `${m.en} — ${m.riskEn}`, m.code)))}
           {section(t.flagsLabel, <>
-            {row(<span className="text-[10px] font-bold rounded border px-1.5 py-0.5 border-rose-200 bg-rose-50 text-rose-700">{t.acmgBadge}</span>, t.isTh ? 'ยีนในรายการ ACMG SF v3.2 ที่มีแนวทางเฝ้าระวังหรือรักษาที่ลดอัตราการเสียชีวิตได้' : 'ACMG SF v3.2 medically actionable gene recommended for reporting on WES/WGS', 'acmg')}
+            {row(<span className="text-[10px] font-bold rounded border px-1.5 py-0.5 border-rose-200 bg-rose-50 text-rose-700">{t.acmgBadge}</span>, t.isTh ? 'ยีนในรายการ ACMG SF v3.3 ที่มีแนวทางเฝ้าระวังหรือรักษาที่ลดอัตราการเสียชีวิตได้' : 'ACMG SF v3.3 medically actionable gene recommended for reporting on WES/WGS', 'acmg')}
             {row(<span className="text-[10px] font-bold rounded border px-1.5 py-0.5 border-emerald-200 bg-emerald-50 text-emerald-700">{t.thaiBadge}</span>, t.isTh ? 'พบบ่อยหรือมีความสำคัญสูงในประเทศไทยและเอเชียตะวันออกเฉียงใต้ (เช่น ธาลัสซีเมีย, G6PD, HLA-B)' : 'High prevalence or clinical priority in Thailand & Southeast Asia (e.g., Thalassemia, G6PD, HLA-B PGx)', 'th')}
             {row(<span className="text-[10px] font-bold rounded border px-1.5 py-0.5 border-fuchsia-200 bg-fuchsia-50 text-fuchsia-700 inline-flex items-center gap-0.5"><Sparkles className="w-2.5 h-2.5" /> {t.txBadge}</span>, t.isTh ? 'มียามุ่งเป้า ยีนบำบัด เอนไซม์ทดแทน หรือการรักษาจำเพาะระดับโมเลกุล' : 'Targeted therapy, enzyme replacement, antisense oligonucleotide, or gene therapy available', 'tx')}
             {row(<span className="text-[10px] font-bold rounded border px-1.5 py-0.5 border-amber-200 bg-amber-50 text-amber-800">{t.repeatBadge}</span>, t.isTh ? 'เกิดจากการขยายตัวของชุดเบสซ้ำ ต้องตรวจด้วย Repeat-Primed PCR (มักตรวจไม่พบใน WES ทั่วไป)' : 'Tandem repeat expansion disorder — requires repeat-primed PCR (often missed by standard WES!)', 'rep')}
@@ -1498,7 +1511,7 @@ const LiveGenomeLookup = ({ query, t }) => {
           <p className="text-[11px] md:text-xs text-slate-500 mt-0.5">{t.liveSub}</p>
         </div>
         <button onClick={runLiveSearch} disabled={status === 'loading'}
-          className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 text-white text-xs font-bold shadow-sm transition-colors">
+          className="max-w-full sm:shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 text-white text-xs font-bold shadow-sm transition-colors">
           <Search className="w-3.5 h-3.5" /> {status === 'loading' ? t.liveSearching : `${t.liveBtn}: “${trimmed}”`}
         </button>
       </div>

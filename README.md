@@ -7,13 +7,13 @@ It is decision support and an educational reference for healthcare professionals
 ## Features
 
 - **Bidirectional Search (`Gene ↔ Disease`)**: Search by HGNC gene symbol or alias (`BRCA1`, `FLT3`, `HBB`, `SRY`, `HLA-B*15:02`, `HLA-B*27`), genetic disease or Thai name (`AML`, `SLE`, `VEXAS`, `Marfan`, `ธาลัสซีเมีย`), disease group (`Oncology`, `Hematology`, `Rheumatology`, `Pharmacogenomics`, `Neurology`), chromosome locus (`17q21`, `Yq11`, `mtDNA`), or clinical hallmark (`aortic dissection`, `bamboo spine`, `auers rods`). Searching any gene immediately surfaces all linked diseases and differential genes; searching any disease surfaces all causative genes and overlapping syndromes.
-- **Curated Clinical Knowledge Base**: Links **359 human genes** and **243 genetic diseases & drug-gene reactions** (**543 verified bidirectional links**) across **14 clinical disease groups**:
-  - **100% Official ACMG SF v3.2** actionable secondary findings (**81/81 genes**)
+- **Curated Clinical Knowledge Base**: Links **361 human genes** and **244 genetic diseases & drug-gene reactions** (**546 bidirectional links**) across **14 clinical disease groups**:
+  - **100% Official ACMG SF v3.3** actionable secondary findings (**84/84 genes**)
   - **Pharmacogenomics** (**28 genes, 23 drug-gene reactions** — CPIC Level A & Thailand MOPH / DMSc high-yield alleles including `HLA-B*15:02`, `HLA-B*58:01`, `HLA-B*13:01`, `HLA-B*57:01`, `HLA-A*31:01`, `CYP2C19`, `CYP2D6`, `CYP2C9`, `VKORC1`, `CYP3A5`, `CYP2B6`, `NAT2`, `NUDT15`, `TPMT`, `DPYD`, `UGT1A1`, `SLCO1B1`, `ABCG2`, `MT-RNR1`, `BCHE`)
   - **Hematology & Hematologic Malignancies** (α/β-thalassemia, `HbE`, `Hb Constant Spring`, AML, APL, MDS, MPN, CML, ALL, CLL, lymphomas, myeloma)
   - **Rheumatology & Autoinflammatory Syndromes** (**30 genes, 18 disorders** — SLE & monogenic lupus, RA, AxSpA, PsA, Behçet, Sjögren, Systemic Sclerosis, ANCA vasculitis, gout, CPPD, VEXAS, DADA2, CAPS, TRAPS, Blau, SAVI, HA20, FMF)
   - **All 24 Nuclear Chromosomes (`1–22`, `X`, `Y`) + `mtDNA`** (including Y-linked `SRY` and `AZFa/b/c` microdeletions) and **128 Thailand / Southeast Asia** clinical highlights — plus optional live NCBI / MyGene.info lookup for all ~20,000+ human genes when online.
-- **Bedside UI Design**: Phone-first responsive layout, instant Light / Dark theme toggle, bilingual EN / ไทย toggle, clickable color-coded Disease Group chips, 6 quick clinical guides (Inheritance Patterns, Interactive Gene-Disease Relationship Map, ACMG SF v3.2 List, Disease Group Panels, Human Chromosome Browser, Genetic Testing Guide), Grid / List / Table views, and Side-by-Side Comparison.
+- **Bedside UI Design**: Phone-first responsive layout, instant Light / Dark theme toggle, bilingual EN / ไทย toggle, clickable color-coded Disease Group chips, 6 quick clinical guides (Inheritance Patterns, Interactive Gene-Disease Relationship Map, ACMG SF v3.3 List, Disease Group Panels, Human Chromosome Browser, Genetic Testing Guide), Grid / List / Table views, and Side-by-Side Comparison.
 
 ## Files
 
@@ -32,7 +32,7 @@ node build.js
 
 ## Data sources
 
-Gene symbols, cytogenetic loci, inheritance patterns, and clinical summaries are curated from HGNC, OMIM, NCBI GeneReviews®, ClinGen, ACMG SF v3.2 (Miller et al., *Genet Med* 2023), Orphanet, CPIC Guidelines, ACR/EULAR & Infevers, and Thailand Ministry of Public Health (DMSc) guidelines.
+Gene symbols, cytogenetic loci, inheritance patterns, and clinical summaries are curated from HGNC, OMIM, NCBI GeneReviews®, ClinGen, ACMG SF v3.3 (Lee et al., *Genet Med* 2025), Orphanet, CPIC Guidelines, ACR/EULAR & Infevers, and Thailand Ministry of Public Health (DMSc) guidelines.
 
 ## Licence
 
