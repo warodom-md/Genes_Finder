@@ -5375,7 +5375,8 @@ const REFERENCES = [
 ];
 
 const CHANGELOG = [
-  {
+  {version:"v1.1.1",date:"1 Jan 2027",en:["The title header now has a soft colour for the app’s topic."],th:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"]},
+{
     version: 'v1.1.0',
     date: '24 Dec 2026',
     en: [
